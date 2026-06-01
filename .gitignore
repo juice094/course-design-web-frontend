@@ -37,3 +37,10 @@ dogfood-output/
 # Auto-generated type declarations
 components.d.ts
 auto-imports.d.ts
+
+# AI / Claude working files
+.claude/
+
+# Binary documents (keep out of git)
+docs/*.doc
+docs/*.docx

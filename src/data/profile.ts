@@ -5,7 +5,7 @@ export const schoolInfo = {
   name: '甘肃农业大学',
   shortName: 'GSAU',
   enName: 'Gansu Agricultural University',
-  website: 'https://www.gsau.edu.cn/',
+  website: `${import.meta.env.BASE_URL}school-homepage/gsau-style.html`,
   motto: '敦品励学，笃志允能',
   location: '甘肃省兰州市安宁区营门村1号',
   established: 1946,

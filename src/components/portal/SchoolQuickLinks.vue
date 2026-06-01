@@ -1,32 +1,22 @@
 <template>
   <div class="ql-section">
     <div class="ql-grid">
-      <router-link
+      <component
         v-for="link in links"
         :key="link.name"
-        :to="link.path"
+        :is="link.href ? 'a' : 'router-link'"
+        v-bind="link.href ? { href: link.href, target: '_self' } : { to: link.path }"
         class="ql-card"
       >
-        <div
-          class="ql-icon"
-          :class="link.color"
-        >
-          <component
-            :is="link.icon"
-            class="ql-svg"
-            :size="20"
-          />
+        <div class="ql-icon" :class="link.color">
+          <component :is="link.icon" class="ql-svg" :size="20" />
         </div>
         <div class="ql-info">
-          <h4 class="ql-name">
-            {{ link.name }}
-          </h4>
-          <p class="ql-desc">
-            {{ link.desc }}
-          </p>
+          <h4 class="ql-name">{{ link.name }}</h4>
+          <p class="ql-desc">{{ link.desc }}</p>
         </div>
         <ChevronRight class="ql-arrow" :size="16" />
-      </router-link>
+      </component>
     </div>
   </div>
 </template>
@@ -57,9 +47,9 @@ const links = [
     icon: CalendarDays,
   },
   {
-    name: '教务入口',
-    desc: '常用教务服务一站式入口',
-    path: '/',
+    name: '学校主页',
+    desc: 'Web技术大学完整门户展示',
+    href: `${import.meta.env.BASE_URL}school-homepage/gsau-style.html`,
     color: 'rose',
     icon: Building2,
   },

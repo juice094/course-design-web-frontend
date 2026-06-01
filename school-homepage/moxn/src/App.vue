@@ -1,7 +1,6 @@
 <template>
   <div id="app-root">
     <TopHeader />
-    <MainNav />
     <main class="app-main">
       <router-view />
     </main>
@@ -12,7 +11,6 @@
 
 <script setup>
 import TopHeader from '@/home/components/common/TopHeader.vue'
-import MainNav from '@/home/components/main/MainNav.vue'
 import PageFooter from '@/home/components/common/PageFooter.vue'
 import FloatLoginBtn from '@/home/components/common/FloatLoginBtn.vue'
 </script>

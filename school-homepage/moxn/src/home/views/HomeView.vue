@@ -1,6 +1,5 @@
 <template>
   <div id="app">
-    <TopHeader />
     <div id="banner-section">
       <BannerSlider />
     </div>
@@ -30,15 +29,10 @@
     <div id="service-section">
       <ServiceIcons />
     </div>
-    <PageFooter />
-    <FloatLoginBtn />
   </div>
 </template>
 
 <script setup>
-import TopHeader from '../components/common/TopHeader.vue'
-import PageFooter from '../components/common/PageFooter.vue'
-import FloatLoginBtn from '../components/common/FloatLoginBtn.vue'
 import BannerSlider from '../components/main/BannerSlider.vue'
 import FocusNews from '../components/main/FocusNews.vue'
 import NewsTabs from '../components/main/NewsTabs.vue'
